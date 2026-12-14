@@ -26,9 +26,9 @@
 | |  | [**Тема №9. Кластеризация растров в Google Earth Engine: выявление пространственных аномалий и оптимизация данных**](https://colab.research.google.com/drive/1rWGeyE30g6rAk6eYgdLkFdEFaiVZ3cey?usp=sharing) | [**Практическая работа №6. Сравнение классификации и кластеризации спутниковых снимков в Google Earth Engine**](https://colab.research.google.com/drive/1mwCV-82k9R5ZtR0NGVJT3oLNyKDG0ZXO?usp=sharing) |
 | 9 | 02.11.2026-08.11.2026 | [**Тема №10. Обработка спутниковых снимков и гравитационных данных: уточнение ЦМР методами машинного обучения и аномалий Буге**](https://colab.research.google.com/drive/1zdVTwxqUn1L4WqGpbBhNN00FHC2SDWcN?usp=sharing) | [**Практическая работа №7. Уточнение ЦМР и аномалий Буге для выбранной территории**](https://colab.research.google.com/drive/1nQnaC9EtRqx6QCRRtGHWBaNTVstLyScK?usp=sharing) |
 | 10 | 09.11.2026-15.11.2026 | [**Тема №11. Прогнозирование временных рядов с использованием методов машинного обучения. Часть №1**](https://colab.research.google.com/drive/1Qc2RNtm5MCEfosx8aLcOZXb4ZVjagZeC?usp=sharing) | |
-| 11 | 09.11.2026-15.11.2026 | [**Тема №11. Прогнозирование временных рядов с использованием методов машинного обучения. Часть №2**](https://colab.research.google.com/drive/1O-GmWYe0iRCqyH0oEA06L3WXXm48q3an?usp=sharing) | |
-| 12 | 09.11.2026-15.11.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №1**](https://colab.research.google.com/drive/1TYz6Y9Pk9Nfx41l95EAlshGcpJNCkkgx?usp=sharing) | |
-| 13 | 09.11.2026-15.11.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №2**](https://colab.research.google.com/drive/1bzndhappInsnzSwfWP2i-4ZULeV5yc7m?usp=sharing) | |
+| 11 | 16.11.2026-22.11.2026 | [**Тема №11. Прогнозирование временных рядов с использованием методов машинного обучения. Часть №2**](https://colab.research.google.com/drive/1O-GmWYe0iRCqyH0oEA06L3WXXm48q3an?usp=sharing) | |
+| 12 | 23.11.2026-29.11.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №1**](https://colab.research.google.com/drive/1TYz6Y9Pk9Nfx41l95EAlshGcpJNCkkgx?usp=sharing) | |
+| 13 | 30.11.2026-06.12.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №2**](https://colab.research.google.com/drive/1bzndhappInsnzSwfWP2i-4ZULeV5yc7m?usp=sharing) | |
 
 [Дополнительная литература](https://cloud.mail.ru/public/veX3/Aasf7g7U8)
 
