@@ -30,8 +30,6 @@
 | 12 | 09.11.2026-15.11.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №1**](https://colab.research.google.com/drive/1TYz6Y9Pk9Nfx41l95EAlshGcpJNCkkgx?usp=sharing) | |
 | 13 | 09.11.2026-15.11.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №2**](https://colab.research.google.com/drive/1bzndhappInsnzSwfWP2i-4ZULeV5yc7m?usp=sharing) | |
 
-| 11 | | [**Тема №10. Полный жизненный цикл разработки моделей машинного обучения: от сбора данных до развёртывания на сервере**](https://u.to/DftfIQ) | |
-
 [Дополнительная литература](https://cloud.mail.ru/public/veX3/Aasf7g7U8)
 
 [Индивидуальное задание (2023–2024)](https://colab.research.google.com/drive/1MoAUgcCaWWJ-c-Rq7Gcc1QmC_PYnyPVd?usp=sharing)
