@@ -28,7 +28,7 @@
 | 10 | 09.11.2026-15.11.2026 | [**Тема №11. Прогнозирование временных рядов с использованием методов машинного обучения. Часть №1**](https://colab.research.google.com/drive/1Qc2RNtm5MCEfosx8aLcOZXb4ZVjagZeC?usp=sharing) | |
 | 11 | 16.11.2026-22.11.2026 | [**Тема №11. Прогнозирование временных рядов с использованием методов машинного обучения. Часть №2**](https://colab.research.google.com/drive/1O-GmWYe0iRCqyH0oEA06L3WXXm48q3an?usp=sharing) | |
 | 12 | 23.11.2026-29.11.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №1**](https://colab.research.google.com/drive/1TYz6Y9Pk9Nfx41l95EAlshGcpJNCkkgx?usp=sharing) | |
-| 13 | 30.11.2026-06.12.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №2**](https://colab.research.google.com/drive/1bzndhappInsnzSwfWP2i-4ZULeV5yc7m?usp=sharing) | |
+| 13 | 30.11.2026-06.12.2026 | [**Тема №12. Прогнозирование временных рядов с использованием методов глубокого обучения. Часть №2**](https://colab.research.google.com/drive/1bzndhappInsnzSwfWP2i-4ZULeV5yc7m?usp=sharing) | [**Практическая работа №8. Прогнозирование временных рядов**](https://colab.research.google.com/drive/1YchpVJ8mojvDoSSlb57dUucMLZuoZhCQ) |
 
 [Дополнительная литература](https://cloud.mail.ru/public/veX3/Aasf7g7U8)
 
